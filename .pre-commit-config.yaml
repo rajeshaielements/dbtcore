@@ -29,7 +29,9 @@ repos:
       - id: isort
         name: isort
         entry: python -m isort
+        args: [--settings-path, pyproject.toml]
         language: system
+        files: ^core/dbt/
         types: [python]
       - id: black
         name: black
